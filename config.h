@@ -5,5 +5,5 @@ String city          = "YOUR_CITY";
 String apiKey        = "API_KEY_FROM_OPENWEATHERMAP";
 
 
-#include "lang_hu.h"
-// #include "lang_en.h"
+#include "lang_en.h"
+// #include "lang_hu.h"
